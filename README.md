@@ -1,3 +1,5 @@
+[![make.fun · desk-spec-rego-20261218](https://make.fun/badge/desk-spec-rego-20261218.svg)](https://make.fun/bounty/desk-spec-rego-20261218?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261218) [![rank](https://make.fun/badge/desk-spec-rego-20261218/tensuns888/makefun-spec-rego-desk/rank.svg)](https://make.fun/bounty/desk-spec-rego-20261218/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261218) [![reward](https://make.fun/badge/desk-spec-rego-20261218/tensuns888/makefun-spec-rego-desk/reward.svg)](https://make.fun/bounty/desk-spec-rego-20261218?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261218)
+
 # makefun-spec-rego-desk
 
 Entry repository for the make.fun desk campaign **spec-rego**
